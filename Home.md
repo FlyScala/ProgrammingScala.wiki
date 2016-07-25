@@ -1,7 +1,7 @@
 * PinS Wiki: https://github.com/codeport/scala/wiki/Programming-in-scala
 
 >A조: 박새미 박창규 서인혁 우명인 이정훈 이현희
->B조: 김도남 김재진 Lee LIM 조민규 조우진
+>B조: 김도남 김재진 싱아형 LIM 조민규 조우진
 
 ## Part 1 스칼라와의 만남
 * [[CHAPTER 1 빠른 출발: 스칼라 소개]]
