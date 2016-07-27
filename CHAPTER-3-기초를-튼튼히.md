@@ -1,21 +1,141 @@
 # 3 기초를 튼튼히
 ## 3.1 연산자 오버로딩?
+* `1 + 2`는 `1.+(2)`와 같다. 
+* 거의 모든 문자를 식별자(identifier)로 사용 할 수 있다.
+```scala
+val xyz_++= = 1 // 정상적으로 컴파일 됨
+val xyz++= = 1 // 컴파일 되지 않음
+```
+* `val abc_+~!@#%^&:<>?*= = 1` 같은 형태도 가능
+* `_` 뒤에서는 연산자와 문자를 섞어 쓸 수 없음.
+* 연산자로 시작하면 나머지 문자도 모두 연산자가 되어야 함. 즉 `val ++- = 3`은 가능하지만 `val ++a = 3`는 불가능
+* ``` ` ``` 으로 묶어서, 띄어쓰기등을 제약 없이 식별자로 사용 할 수 있다.
+``` `test that addition works` = assert(1 + 1 == 2) ```
+* 패턴매칭 식별자, 소문자는 새로 할당되는 변수, 대문자는 타입으로 인식한다.
+```scala
+def foo(str: String) = {
+    val word = "bar" 
+    str match {
+      case word => println(word)
+      case _    => println("Something else")
+    }
+  } 
+```
+```scala
+def foo(str: String) = {
+    val Word = "bar" 
+    str match {
+      case Word => println(word) // 컴파일 오류, 대문자이므로 타입으로 인식함
+      case _    => println("Something else")
+    }
+  } 
+```
+> 이런 제약은 Erlang에서 왔다고 한다(?)
+
+### 3.1.1 편의 구문
+연산자는 반드시 필요한 경우에만 사용하도록 한다.
+
 ## 3.2 빈 인자 목록이 있는 메서드 
+* `"hello".length()``` 처럼 원래 `()`가 존재하는 경우는 생략 가능, `List.size`처럼 원래 존재하지 않는 경우 `()`를 붙이면 오류가 발생함.
+* 스칼라의 관례는 부수효과(side effect)가 존재하는 경우는 `()`를 붙여준다.
+```scala
+List(1, 2, 3, 4).filter((i: Int) => isEven(i)).foreach((i: Int) => println(i)) List(1, 2, 3, 4).filter(i => isEven(i)).foreach(i => println(i))
+List(1, 2, 3, 4).filter(isEven).foreach(println)
+List(1, 2, 3, 4) filter isEven foreach println
+```
+
 ## 3.3 우선순위 규칙
+* 연산자는 일반적인 연산 순서와 거의 같다.
+* 단, `::`, `+:` 처럼 마지막에 `:`이 오는 경우는 우측결합이 된다.
+```scala
+1 :: 2 :: 3 :: List()        //> List(1, 2, 3)
+List().::(3).::(2).::(1)     //> List(1, 2, 3)
+```
+
 ## 3.4 영역 특화 언어 
+* 내장 DSL의 예로 ScalaTest
+* 스칼라의 기존 XML, [Json4s](http://json4s.org/)에서 Json 예제를 참고 
+
 ## 3.5 스칼라 if 문 
-## 3.6 스칼라 for 내장 
+* 항상 값을 리턴함
+* 리턴 타입은 최소 상위 바운드
+```scala
+if(true) List(1) else Set(1) //> Iterable[Int]
+```
+
+## 3.6 스칼라 for 내장
+* for comprehension, for expression으로 부름. 
+
 ### 3.6.1 for 루프 
+* 부수효과만을 사용하는 경우
+
 ### 3.6.2 제너레이터 식
+```scala
+for(i <- 1 to 10) println(i)
+```
+
 ### 3.6.3 가드: 값 걸러내기 
+```scala
+for{i <- 1 to 10
+  if (i % 2 == 0)  // 가드문
+} println(i)
+```
+
 ### 3.6.4 yield로 값 만들어내기
+```scala
+val odds = for{i <- 1 to 10
+  if (i % 2 == 0)
+} yield i
+evens             //> Vector(2, 4, 6 ...)
+```
+
 ### 3.6.5 확장 영역과 값 정의
+* 값을 새로 생성하는 경우
+```scala
+for {
+  i <- 1 to 10
+  doubled = i * 2  // val 을 통해 새로 할당 할 필요가 없음
+} println(doubled)
+```
+* 
+```scala
+val ls = List(Some(1), None, Some(2), None)
+  
+for {
+  option <- ls
+  n <- option
+} println(n)
+
+// 패턴 매칭
+for {
+  Some(n) <- ls
+} println(n)
+```
+
 ## 3.7 다른 루프 표현 
+거의 사용하지 않음
 ### 3.7.1 스칼라 while 루프
 ### 3.7.2 스칼라 do-while 루프
+
 ## 3.8 조건 연산자
+* `&&`, `||`, `>`, `>=`
+
 ## 3.9 try, catch, finally 사용하기 
+* finally 는 리턴 값, 타입추론에 영향을 미치지 않음. (책에 없는 듯?)
+```scala
+val result: String = try {
+  throw new RuntimeException()
+  "Foo"
+} catch {
+  case e: RuntimeException => "Bar" // 패턴매칭을 사용 할 수 있음.
+} finally {
+  "FooBar"  // 리턴 되지 않음.
+}
+```
+
 ## 3.10 이름에 의한 호출과 값에 의한 호출
+
+
 ## 3.11 지연값 
 ## 3.12 열거값 
 ## 3.13 문자열 인터폴레이션 
