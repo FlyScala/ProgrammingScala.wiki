@@ -84,12 +84,26 @@ def stuffWithBigInteger() = {
 * `ONE => _`과 같이 사용하지 않을 선언을 감추기도 가능
  * *몇몇 타입이나 메서드를 제외한 나머지 전부를 임포트할 때 이런 기법을 사용하라* 라고 하는데 잘 안됨
 
-
-
 ### 2.12.1 임포트는 상대적이다.
+자바 임포트와 스칼라 임포트와의 차이점 중 하나: 스칼라 임포트는 *상대적*이라는 것
+
+```scala
+import scala.collection.mutable_  // 일반적인 임포트
+import collection.immutable._     // 'scala' 패키지는 기본 import 되어 있음
+
+// 상대적이라니 이렇게도 쓸 수는 있음
+import collection._   
+import immutable._
+
+import _root_.scala.collection.parallel._ // 실제 최상위 패키지부터 시작하는 전체 경로
+```
+
+* [Quiz] scala가 기본 패키지로 임포트 되어 있다는 건 `import scala._`를 의미하는가?
+* [Quiz] 그렇다면 기본적으로 scala 패키지 밑에 모든 패키지를 임포트 한다는 뜻이 아닌가?
 
 
 ### 2.12.2 패키지 객체
+
 
 ## 2.13 추상 타입과 매개변수화한 타입
 
