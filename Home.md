@@ -5,7 +5,7 @@
   * 왜 스칼라인가? - 이현희
   * 스칼라 설치하기 - 최정열
   * [스칼라 맛보기](https://github.com/FlyScala/ProgrammingScala/wiki/1.3-%EC%8A%A4%EC%B9%BC%EB%9D%BC-%EB%A7%9B%EB%B3%B4%EA%B8%B0) - 우명인
-  * 동시성 맛보기 - 박새미
+  * [동시성 맛보기](https://github.com/FlyScala/ProgrammingScala/wiki/1.4-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%A7%9B%EB%B3%B4%EA%B8%B0) - 박새미
   * 마치며 - 박창규
 
 * [[CHAPTER 2 입력은 조금만, 일은 더 많이]]
