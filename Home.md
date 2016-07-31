@@ -4,7 +4,7 @@
 * [[CHAPTER 1 빠른 출발: 스칼라 소개]]
   * 왜 스칼라인가? - 이현희
   * 스칼라 설치하기 - 최정열
-  * 스칼라 맛보기 - 우명인
+  * [스칼라 맛보기](https://github.com/FlyScala/ProgrammingScala/wiki/1.3-%EC%8A%A4%EC%B9%BC%EB%9D%BC-%EB%A7%9B%EB%B3%B4%EA%B8%B0) - 우명인
   * 동시성 맛보기 - 박새미
   * 마치며 - 박창규
 
