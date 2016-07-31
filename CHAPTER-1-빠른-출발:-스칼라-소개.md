@@ -14,4 +14,5 @@
 ## 동시성 맛보기 
 
 ## 마치며
-
+ * 유용한 리소스를 scala 공홈에서 찾을 수 있다: http://scala-lang.org
+ * Typesafe는 scala와 JVM-based 개발툴과 Akka, Play를 포함한 Framework들을 지원한다.
