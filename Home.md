@@ -1,4 +1,5 @@
 스터디에 관한 내용은 [이곳](https://github.com/FlyScala/ProgrammingScala)을 참고해주세요.
+1. [[2016-08-01]]
 
 # Part 1 스칼라와의 만남
 ## [[CHAPTER 1 빠른 출발: 스칼라 소개]]
