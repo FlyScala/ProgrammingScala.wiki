@@ -128,6 +128,45 @@ package object json {                   // package 키워드 사용 후 객체 �
 
 * scala 패키지의 소스: [package.scala](https://github.com/scala/scala/blob/v2.11.8/src/library/scala/package.scala)
 
+* 다른 용도로 패키지 내의 모든 클래스들이 공유할 함수나, 변수 및 다른 코드를 넣을 때도 패키지 객체 사용 가능
+* 내용 및 코드 참조 6.7. Putting Common Code in Package Objects in Scala cookbook
+```scala
+package object model {
+
+  // field
+  val MAGIC_NUM = 42
+
+  // method
+  def echo(a: Any) { println(a) }
+
+  // enumeration
+  object Margin extends Enumeration {
+    type Margin = Value
+    val TOP, BOTTOM, LEFT, RIGHT = Value
+  }
+
+  // type definition
+  type MutableMap[K, V] = scala.collection.mutable.Map[K, V]
+  val MutableMap = scala.collection.mutable.Map
+}
+
+
+package com.alvinalexander.myapp.model
+
+object MainDriver extends App {
+
+  // access our method, constant, and enumeration
+  echo("Hello, world")
+  echo(MAGIC_NUM)
+  echo(Margin.LEFT)
+
+  // use our MutableMap type (scala.collection.mutable.Map)
+  val mm = MutableMap("name" -> "Al")
+  mm += ("password" -> "123")
+  for ((k,v) <- mm) printf("key: %s, value: %s\n", k, v)
+}
+```
+
 ## 2.13 추상 타입과 매개변수화한 타입
 
 ## 2.14 마치며
