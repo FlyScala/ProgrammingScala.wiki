@@ -104,6 +104,29 @@ import _root_.scala.collection.parallel._ // 실제 최상위 패키지부터 �
 
 ### 2.12.2 패키지 객체
 
+* 라이브러리 개발 시 API의 공개적 진입점을 어디에 노출하여 사용자가 임포트 하게 할지 결정이 필요
+* 자바의 경우 패키지 안에 정의하는 것이 일반적
+ * io 패키지 내 모든 타입을 임포트 => `import java.io.*;`
+* 만약 json이라는 패키지와 JSON 클래스가 있고, 이 안에 정적 메서드를 사용해야 한다면
+ * `static import com.example.json.JSON.*;`
+* 위 예에서 스칼라라면 => `import com.example.json._`을 이미 설명했다.
+ * *이 방법은 임포트 문 하나로 API 사용자가 필요한 모든 타입과 메서드, 값을 노출하게 됨*
+
+> 그렇다면 어떻게 필요한 메서드, 값만을 노출시킬 수 있을까?
+
+* 패키지 객체(package object)를 사용하면 됨
+
+```scala
+// src/com/example/json/package.scala   // 파일 이름은 관례적으로 package.scala 사용
+package com.example                     // 부모 패키지 영역 선언
+
+package object json {                   // package 키워드 사용 후 객체 명 기입
+  class JSONObject { ... }              // 노출할 멤버 정의
+  def fromString(string: String): JSONObject = { ... }
+}
+```
+
+* scala 패키지의 소스: [package.scala](https://github.com/scala/scala/blob/v2.11.8/src/library/scala/package.scala)
 
 ## 2.13 추상 타입과 매개변수화한 타입
 
