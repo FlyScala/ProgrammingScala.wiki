@@ -1,54 +1,55 @@
 스터디에 관한 내용은 [이곳](https://github.com/FlyScala/ProgrammingScala)을 참고해주세요.
 
-## Part 1 스칼라와의 만남
-* [[CHAPTER 1 빠른 출발: 스칼라 소개]]
-  1. [왜 스칼라인가?](https://github.com/FlyScala/ProgrammingScala/wiki/1.1-%EC%99%9C-%EC%8A%A4%EC%B9%BC%EB%9D%BC%EC%9D%B8%EA%B0%80%3F) - 이현희
-  2. [[스칼라 설치하기]] - 최정열
-  3. [스칼라 맛보기](https://github.com/FlyScala/ProgrammingScala/wiki/1.3-%EC%8A%A4%EC%B9%BC%EB%9D%BC-%EB%A7%9B%EB%B3%B4%EA%B8%B0) - 우명인
-  4. [동시성 맛보기](https://github.com/FlyScala/ProgrammingScala/wiki/1.4-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%A7%9B%EB%B3%B4%EA%B8%B0) - 박새미
-  5. 마치며 - 박창규
+# Part 1 스칼라와의 만남
+## [[CHAPTER 1 빠른 출발: 스칼라 소개]]
+1. [왜 스칼라인가?](https://github.com/FlyScala/ProgrammingScala/wiki/1.1-%EC%99%9C-%EC%8A%A4%EC%B9%BC%EB%9D%BC%EC%9D%B8%EA%B0%80%3F) - 이현희
+1. [[스칼라 설치하기]] - 최정열
+1. [스칼라 맛보기](https://github.com/FlyScala/ProgrammingScala/wiki/1.3-%EC%8A%A4%EC%B9%BC%EB%9D%BC-%EB%A7%9B%EB%B3%B4%EA%B8%B0) - 우명인
+1. [동시성 맛보기](https://github.com/FlyScala/ProgrammingScala/wiki/1.4-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%A7%9B%EB%B3%B4%EA%B8%B0) - 박새미
+1. [[마치며_]] - 박창규
 
-* [[CHAPTER 2 입력은 조금만, 일은 더 많이]]
-  * 세미콜론 - 김도남
-  * 변수 정의 - 김도남 
-  * 범위 - 김재진
-  * 부분 함수 - 김재진
-  * 메서드 선언 - 김재진
-  * 타입 정보 추론하기 - 싱아형
-  * 예약어 - 싱아형
-  * 리터럴 값 - IK
-  * Option, Some, None: null 사용 피하기 - IK
-  * 봉인된 클래스 계층 - IK
-  * 파일과 이름공간으로 코드 구조화하기 - IK
-  * [타입과 멤버 임포트하기](https://github.com/FlyScala/ProgrammingScala/wiki/CHAPTER-2-%EC%9E%85%EB%A0%A5%EC%9D%80-%EC%A1%B0%EA%B8%88%EB%A7%8C,-%EC%9D%BC%EC%9D%80-%EB%8D%94-%EB%A7%8E%EC%9D%B4#212-%ED%83%80%EC%9E%85%EA%B3%BC-%EB%A9%A4%EB%B2%84-%EC%9E%84%ED%8F%AC%ED%8A%B8%ED%95%98%EA%B8%B0) - 조우진
-  * [추상 타입과 매개변수화한 타입](https://github.com/FlyScala/ProgrammingScala/wiki/CHAPTER-2-%EC%9E%85%EB%A0%A5%EC%9D%80-%EC%A1%B0%EA%B8%88%EB%A7%8C,-%EC%9D%BC%EC%9D%80-%EB%8D%94-%EB%A7%8E%EC%9D%B4#213-%EC%B6%94%EC%83%81-%ED%83%80%EC%9E%85%EA%B3%BC-%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98%ED%99%94%ED%95%9C-%ED%83%80%EC%9E%85) - 조우진
-  * [마치며](https://github.com/FlyScala/ProgrammingScala/wiki/CHAPTER-2-%EC%9E%85%EB%A0%A5%EC%9D%80-%EC%A1%B0%EA%B8%88%EB%A7%8C,-%EC%9D%BC%EC%9D%80-%EB%8D%94-%EB%A7%8E%EC%9D%B4#214-%EB%A7%88%EC%B9%98%EB%A9%B0) - 조우진
 
-* [[CHAPTER 3 기초를 튼튼히]]
+## [[CHAPTER 2 입력은 조금만, 일은 더 많이]]
+1. 세미콜론 - 김도남
+1. 변수 정의 - 김도남
+1. 범위 - 김재진
+1. 부분 함수 - 김재진
+1. 메서드 선언 - 김재진
+1. 타입 정보 추론하기 - 싱아형
+1. 예약어 - 싱아형
+1. 리터럴 값 - IK
+1. Option, Some, None: null 사용 피하기 - IK
+1. 봉인된 클래스 계층 - IK
+1. 파일과 이름공간으로 코드 구조화하기 - IK
+1. [타입과 멤버 임포트하기](https://github.com/FlyScala/ProgrammingScala/wiki/CHAPTER-2-%EC%9E%85%EB%A0%A5%EC%9D%80-%EC%A1%B0%EA%B8%88%EB%A7%8C,-%EC%9D%BC%EC%9D%80-%EB%8D%94-%EB%A7%8E%EC%9D%B4#212-%ED%83%80%EC%9E%85%EA%B3%BC-%EB%A9%A4%EB%B2%84-%EC%9E%84%ED%8F%AC%ED%8A%B8%ED%95%98%EA%B8%B0) - 조우진
+1. [추상 타입과 매개변수화한 타입](https://github.com/FlyScala/ProgrammingScala/wiki/CHAPTER-2-%EC%9E%85%EB%A0%A5%EC%9D%80-%EC%A1%B0%EA%B8%88%EB%A7%8C,-%EC%9D%BC%EC%9D%80-%EB%8D%94-%EB%A7%8E%EC%9D%B4#213-%EC%B6%94%EC%83%81-%ED%83%80%EC%9E%85%EA%B3%BC-%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98%ED%99%94%ED%95%9C-%ED%83%80%EC%9E%85) - 조우진
+1. [마치며](https://github.com/FlyScala/ProgrammingScala/wiki/CHAPTER-2-%EC%9E%85%EB%A0%A5%EC%9D%80-%EC%A1%B0%EA%B8%88%EB%A7%8C,-%EC%9D%BC%EC%9D%80-%EB%8D%94-%EB%A7%8E%EC%9D%B4#214-%EB%A7%88%EC%B9%98%EB%A9%B0) - 조우진
 
-## Part 2 기본기 다지기
-* [[CHAPTER 4 패턴 매칭]]
-* [[CHAPTER 5 암시]]
-* [[CHAPTER 6 스칼라 함수형 프로그래밍]]
-* [[CHAPTER 7 for 내장]]
-* [[CHAPTER 8 스칼라 객체지향 프로그래밍]]
-* [[CHAPTER 9 트레이트]]
-* [[CHAPTER 10 스칼라 객체 시스템 I]]
-* [[CHAPTER 11 스칼라 객체 시스템 II]]
-* [[CHAPTER 12 스칼라 컬렉션 라이브러리]]
-* [[CHAPTER 13 가시성 규칙]]
+## [[CHAPTER 3 기초를 튼튼히]]
 
-## Part 3 기초를 넘어서
-* [[CHAPTER 14 스칼라 타입 시스템 I]]
-* [[CHAPTER 15 스칼라 타입 시스템 II]]
-* [[CHAPTER 16 고급 함수형 프로그래밍]]
+# Part 2 기본기 다지기
+## [[CHAPTER 4 패턴 매칭]]
+## [[CHAPTER 5 암시]]
+## [[CHAPTER 6 스칼라 함수형 프로그래밍]]
+## [[CHAPTER 7 for 내장]]
+## [[CHAPTER 8 스칼라 객체지향 프로그래밍]]
+## [[CHAPTER 9 트레이트]]
+## [[CHAPTER 10 스칼라 객체 시스템 I]]
+## [[CHAPTER 11 스칼라 객체 시스템 II]]
+## [[CHAPTER 12 스칼라 컬렉션 라이브러리]]
+## [[CHAPTER 13 가시성 규칙]]
 
-##Part 4 고급 주제 및 실전 응용
-* [[CHAPTER 17 동시성 프로그래밍 도구]]
-* [[CHAPTER 18 스칼라를 활용한 빅데이터]]
-* [[CHAPTER 19 스칼라 동적 호출]]
-* [[CHAPTER 20 스칼라 영역 특화 언어]]
-* [[CHAPTER 21 스칼라 도구와 라이브러리]]
-* [[CHAPTER 22 자바 상호 운용성]]
-* [[CHAPTER 23 애플리케이션 설계]]
-* [[CHAPTER 24 메타프로그래밍: 매크로와 리플렉션]]
+# Part 3 기초를 넘어서
+## [[CHAPTER 14 스칼라 타입 시스템 I]]
+## [[CHAPTER 15 스칼라 타입 시스템 II]]
+## [[CHAPTER 16 고급 함수형 프로그래밍]]
+
+# Part 4 고급 주제 및 실전 응용
+## [[CHAPTER 17 동시성 프로그래밍 도구]]
+## [[CHAPTER 18 스칼라를 활용한 빅데이터]]
+## [[CHAPTER 19 스칼라 동적 호출]]
+## [[CHAPTER 20 스칼라 영역 특화 언어]]
+## [[CHAPTER 21 스칼라 도구와 라이브러리]]
+## [[CHAPTER 22 자바 상호 운용성]]
+## [[CHAPTER 23 애플리케이션 설계]]
+## [[CHAPTER 24 메타프로그래밍: 매크로와 리플렉션]]
