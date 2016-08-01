@@ -2,11 +2,11 @@
 
 ## Part 1 스칼라와의 만남
 * [[CHAPTER 1 빠른 출발: 스칼라 소개]]
-  * [왜 스칼라인가?](https://github.com/FlyScala/ProgrammingScala/wiki/1.1-%EC%99%9C-%EC%8A%A4%EC%B9%BC%EB%9D%BC%EC%9D%B8%EA%B0%80%3F) - 이현희
-  * [[스칼라 설치하기]] - 최정열
-  * [스칼라 맛보기](https://github.com/FlyScala/ProgrammingScala/wiki/1.3-%EC%8A%A4%EC%B9%BC%EB%9D%BC-%EB%A7%9B%EB%B3%B4%EA%B8%B0) - 우명인
-  * [동시성 맛보기](https://github.com/FlyScala/ProgrammingScala/wiki/1.4-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%A7%9B%EB%B3%B4%EA%B8%B0) - 박새미
-  * 마치며 - 박창규
+  1. [왜 스칼라인가?](https://github.com/FlyScala/ProgrammingScala/wiki/1.1-%EC%99%9C-%EC%8A%A4%EC%B9%BC%EB%9D%BC%EC%9D%B8%EA%B0%80%3F) - 이현희
+  2. [[스칼라 설치하기]] - 최정열
+  3. [스칼라 맛보기](https://github.com/FlyScala/ProgrammingScala/wiki/1.3-%EC%8A%A4%EC%B9%BC%EB%9D%BC-%EB%A7%9B%EB%B3%B4%EA%B8%B0) - 우명인
+  4. [동시성 맛보기](https://github.com/FlyScala/ProgrammingScala/wiki/1.4-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%A7%9B%EB%B3%B4%EA%B8%B0) - 박새미
+  5. 마치며 - 박창규
 
 * [[CHAPTER 2 입력은 조금만, 일은 더 많이]]
   * 세미콜론 - 김도남
