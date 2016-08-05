@@ -169,5 +169,83 @@ object MainDriver extends App {
 
 ## 2.13 추상 타입과 매개변수화한 타입
 
+매개변수화한 타입이란? 
+* 자바와 제네릭스와 거의 같다!
+* 자바는 "<", ">"를 사용하지만, 스칼라는 메서드명에서 쓸 수 있어 "[","]" 사용
+* `val strings: List[String] = List("one", "two", "three")`
+
+* List[A]와 같은 컬렉션은 매개변수 A에 거의 모든 타입을 끼워넣을 수 있다.
+ * 그렇지 않은 경우는 어떤 케이스일까?
+* 이를 매개변수화한 다형성(parametric polymorphism)이라 함
+ * http://www.scala-lang.org/api/current/#scala.collection.immutable.List
+ * `sealed abstract class List[+A]`
+
+* `+` 의미 : "B가 A의 서브타입일 경우 => List[B]도 List[A]의 *서브타입*", 공변성 타입지정
+ * 어떤 함수 `f(list: List[Any])`가 있다면 이 함수에 `List[String]`을 넘겨도 잘 동작해야 함
+* `-` 의미 : "B가 A의 서브타입일 경우 => List[B]가 List[A]의 *슈퍼타입*", 반공변성 타입지정
+ * 다소 직관적이지 않지만 14.1절과 10.1.1에서 자세하게 살펴보자
+
+[추상타입 방식](http://docs.scala-lang.org/ko/tutorials/tour/abstract-types)
+* 추상 타입은 본성이 완전히 식별되지 않은 타입
+* 다른 타입의 멤버로 선언 가능
+* 매개변수화한 타입을 사용하는 수 많은 설계 문제에 사용 가능
+* 추상타입, 매개변수화한 타입은 불필요하게 겹치지 않고 각각 특정 설계 문제를 해결할 수 있는 강점/약점이 존재
+
+```scala
+package com.example.types
+
+import java.io.File
+
+abstract class BulkReader {
+  type In
+  val source: In
+  def read: String
+}
+
+class StringBulkReader(val source: String) extends BulkReader {
+  override type In = String
+
+  override def read: String = source
+}
+
+class FileBulkReader(val source: File) extends BulkReader {
+  override type In = File
+
+  override def read: String = {
+    // 일부러 여기서 import 해 봄
+    import java.io.FileInputStream
+    import java.io.BufferedInputStream
+
+    val in = new BufferedInputStream(new FileInputStream(source))
+    val numBytes = in.available()
+    val bytes = new Array[Byte](numBytes)
+    in.read(bytes, 0, numBytes)
+    new String(bytes)
+  }
+}
+```
+
+* `type`필드는 매개변수화한 타입의 타입 매개변수와 매우 비슷하게 동작
+```scala
+abstract class BulkReader[In] {
+  val source: In
+  ...
+}
+
+class StringBulkReader(val source: String) extends BulkReader[String] { ... }
+ 
+class FileBulkReader(val source: File) extends BulkReader[File] { ... }
+```
+
+그렇다면 매개변수화한 타입 대신 타입 멤버를 사용하는 것의 이점은?
+* 타입 매개변수가 매개변수화한 타입과 관계가 없는 경우 적절
+ * List[A]는 A가 Int, String, Person등 어떤 것이어도 무관
+ * http://www.artima.com/weblogs/viewpost.jsp?thread=270195
+ * http://www.artima.com/scalazine/articles/scalas_type_system.html#abstracttypes
+
 ## 2.14 마치며
+
+* 리터럴, 키워드, 파일 구성, 임포트 등 실용적 기본 확인
+* 변수, 메서드, 클래스 선언 법
+* null보단 Option
 
