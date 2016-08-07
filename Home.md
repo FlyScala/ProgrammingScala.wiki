@@ -21,8 +21,8 @@
 1. 예약어 - 싱아형
 1. [[리터럴 값]] - IK
 1. [[Option, Some, None: null 사용 피하기]] - IK
-1. 봉인된 클래스 계층 - IK
-1. 파일과 이름공간으로 코드 구조화하기 - IK
+1. [[봉인된 클래스 계층]] - IK
+1. [[파일과 이름공간으로 코드 구조화하기]] - IK
 1. [타입과 멤버 임포트하기](https://github.com/FlyScala/ProgrammingScala/wiki/CHAPTER-2-%EC%9E%85%EB%A0%A5%EC%9D%80-%EC%A1%B0%EA%B8%88%EB%A7%8C,-%EC%9D%BC%EC%9D%80-%EB%8D%94-%EB%A7%8E%EC%9D%B4#212-%ED%83%80%EC%9E%85%EA%B3%BC-%EB%A9%A4%EB%B2%84-%EC%9E%84%ED%8F%AC%ED%8A%B8%ED%95%98%EA%B8%B0) - 조우진
 1. [추상 타입과 매개변수화한 타입](https://github.com/FlyScala/ProgrammingScala/wiki/CHAPTER-2-%EC%9E%85%EB%A0%A5%EC%9D%80-%EC%A1%B0%EA%B8%88%EB%A7%8C,-%EC%9D%BC%EC%9D%80-%EB%8D%94-%EB%A7%8E%EC%9D%B4#213-%EC%B6%94%EC%83%81-%ED%83%80%EC%9E%85%EA%B3%BC-%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98%ED%99%94%ED%95%9C-%ED%83%80%EC%9E%85) - 조우진
 1. [마치며](https://github.com/FlyScala/ProgrammingScala/wiki/CHAPTER-2-%EC%9E%85%EB%A0%A5%EC%9D%80-%EC%A1%B0%EA%B8%88%EB%A7%8C,-%EC%9D%BC%EC%9D%80-%EB%8D%94-%EB%A7%8E%EC%9D%B4#214-%EB%A7%88%EC%B9%98%EB%A9%B0) - 조우진
