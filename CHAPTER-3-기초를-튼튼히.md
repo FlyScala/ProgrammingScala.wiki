@@ -126,12 +126,23 @@ Scottish Terrier
 ~~~
 
 ### 3.6.4 yield로 값 만들어내기
+ * yield 키워드를 이용해서 for 식에서 새로운 컬렉션을 만듬
 ```scala
-val odds = for{i <- 1 to 10
-  if (i % 2 == 0)
-} yield i
-evens             //> Vector(2, 4, 6 ...)
+val dogBreeds = List("Doberman", "Yorkshire Terrier", "Dachshund", "Scottish Terrier", "Great Dane", "Portuguese Water Dog")
+
+  val filteredBreeds = for {
+    breed <- dogBreeds
+    if breed.contains("Terrier") && !breed.startsWith("Yorkshire")
+  } yield breed
+
+  println(filteredBreeds)
 ```
+~~~
+List(Scottish Terrier)
+~~~
+ * for 식을 반복하면서 걸러낸 결과를 breed라는 이름의 값으로 만들어내고, 매번 누적됨
+ * 결과컬렉션은 최종적으로 filteredBreeds에 저장됨
+ * ___결과컬렉션의 타입은 for 식의 대상 컬렉션의 타입으로부터 추론됨___
 
 ### 3.6.5 확장 영역과 값 정의
 * 값을 새로 생성하는 경우
