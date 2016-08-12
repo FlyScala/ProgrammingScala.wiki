@@ -145,27 +145,24 @@ List(Scottish Terrier)
  * ___결과컬렉션의 타입은 for 식의 대상 컬렉션의 타입으로부터 추론됨___
 
 ### 3.6.5 확장 영역과 값 정의
-* 값을 새로 생성하는 경우
-```scala
-for {
-  i <- 1 to 10
-  doubled = i * 2  // val 을 통해 새로 할당 할 필요가 없음
-} println(doubled)
-```
-* 
-```scala
-val ls = List(Some(1), None, Some(2), None)
-  
-for {
-  option <- ls
-  n <- option
-} println(n)
+ * 스칼라의 for 내장은 for 식의 앞부분에서 정의한 값을 뒷부분에서 참조할 수 있음
+```scalc
+val dogBreeds = List("Doberman", "Yorkshire Terrier", "Dachshund", "Scottish Terrier", "Great Dane", "Portuguese Water Dog")
 
-// 패턴 매칭
 for {
-  Some(n) <- ls
-} println(n)
+ breed <- dogBreeds
+ upcaseBreed = breed.toUpperCase()
+} println(upcaseBreed)
 ```
+~~~
+DOBERMAN
+YORKSHIRE TERRIER
+DACHSHUND
+SCOTTISH TERRIER
+GREAT DANE
+PORTUGUESE WATER DOG
+~~~
+ * for식의 앞부분에서 정의한 breed를 그 다음 식에서 사용해서 대문자로 변환함
 
 ## 3.7 다른 루프 표현 
 거의 사용하지 않음
