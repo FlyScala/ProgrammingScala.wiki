@@ -164,10 +164,37 @@ PORTUGUESE WATER DOG
 ~~~
  * for식의 앞부분에서 정의한 breed를 그 다음 식에서 사용해서 대문자로 변환함
 
+```scala
+  val dogBreeds = List(Some("Doberman"), None, Some("Yorkshire Terrier"),
+                        Some("Dachshund"), None, Some("Scottish Terrier"),
+                        None, Some("Great Dane"), Some("Portuguese Water Dog"))
+
+  println("first pass : ")
+  for {
+    breedOption <- dogBreeds
+    breed <- breedOption
+    upcaseBreed = breed.toUpperCase()
+  } println(upcaseBreed)
+
+  println("second pass : ")
+  for {
+    Some(breed) <- dogBreeds
+    upcaseBreed = breed.toUpperCase()
+  } println(upcaseBreed)
+```
+ * for식 안의 upcaseBreed는 변경불가능한(immutable) 값이지만 val 키워드를 붙여줄 필요는 없음
+ * Option(Some, None) 기반의 컬렉션을 사용
+ * None으로부터 객체를 뽑아내면 원래 예외가 발생하지만, for 내장은 알아서 None 처리를 건너뜀 ('if breedOption != None'을 명시적으로 추가한 것과 같은 효과)
+ * ___for 내장의 첫번째 식은 반드시 화살표를 사용한 추출,반복을 수행해야 함___
+ * 스칼라에는 일반적인 언어에서 사용하는 break, continue 기능을 지원하지 않음 -> 조건식이나 재귀 사용, 컬렉션에서 미리 filtering 수행
+
 ## 3.7 다른 루프 표현 
-거의 사용하지 않음
+ * for 내장이 강력하고 유연한 기능을 지원해 다른 루프는 거의 사용하지 않음
 ### 3.7.1 스칼라 while 루프
+ * 조건이 참인 동안 코드 블록 반복
 ### 3.7.2 스칼라 do-while 루프
+ * while과 마찬가지로 조건이 참인 동안 코드 블록 반복
+ * while과 다르게 블록을 먼저 실행한 다음에 조건을 만족하는지 검사
 
 ## 3.8 조건 연산자
 * `&&`, `||`, `>`, `>=`
