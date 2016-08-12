@@ -88,16 +88,42 @@ Portuguese Water Dog
 ~~~
 
 ### 3.6.2 제너레이터 식
+ * 3.6.1의 코드에서 'breed <- dogBreeds'와 같은 부분을 제터레이터 식이라고 함
+ * ___제너레이터 식 : 컬렉션으로부터 개별 값을 생성___
 ```scala
 for(i <- 1 to 10) println(i)
 ```
+~~~
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+~~~
 
-### 3.6.3 가드: 값 걸러내기 
+### 3.6.3 가드: 값 걸러내기
+ * for 내장에 if문을 추가하여 원하는 원소만을 남겨두고 값을 걸러냄
+ * 가드는 하나 뿐 아니라 둘 이상도 사용 가능함
 ```scala
-for{i <- 1 to 10
-  if (i % 2 == 0)  // 가드문
-} println(i)
+// 하나의 가드 사용
+val dogBreeds = List("Doberman", "Yorkshire Terrier", "Dachshund", "Scottish Terrier", "Great Dane", "Portuguese Water Dog")
+
+  for (breed <- dogBreeds
+    if breed.contains("Terrier")
+    if !breed.startsWith("Yorkshire")
+    // if breed.contains("Terrier") && !breed.startsWith("Yorkshire")
+  )
+    println(breed)
 ```
+~~~
+// Terrier라는 문자열을 포함하며, Yorkshire로 시작하지 않는 원소만을 남겨둠
+Scottish Terrier
+~~~
 
 ### 3.6.4 yield로 값 만들어내기
 ```scala
