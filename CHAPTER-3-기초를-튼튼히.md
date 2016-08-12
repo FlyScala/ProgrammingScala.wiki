@@ -67,10 +67,25 @@ if(true) List(1) else Set(1) //> Iterable[Int]
 ```
 
 ## 3.6 스칼라 for 내장
-* for comprehension, for expression으로 부름. 
+* for comprehension (for 내장), for expression (for 식) 으로 부름. 
+* 내장 = 보통 하나 이상의 컬렉션을 순회하면서, 해당 컬렉션을 이해하고 새로운 컬렉션을 계산
 
 ### 3.6.1 for 루프 
-* 부수효과만을 사용하는 경우
+* 아무 값도 반환하지 않으며, 부수효과만을 사용하는 경우
+```scala
+val dogBreeds = List("Doberman", "Yorkshire Terrier", "Dachshund", "Scottish Terrier", "Great Dane", "Portuguese Water Dog")
+
+for (breed <- dogBreeds)
+  println(breed)
+```
+~~~
+Doberman
+Yorkshire Terrier
+Dachshund
+Scottish Terrier
+Great Dane
+Portuguese Water Dog
+~~~
 
 ### 3.6.2 제너레이터 식
 ```scala
