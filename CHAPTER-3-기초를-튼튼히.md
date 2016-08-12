@@ -113,11 +113,11 @@ for(i <- 1 to 10) println(i)
 // 하나의 가드 사용
 val dogBreeds = List("Doberman", "Yorkshire Terrier", "Dachshund", "Scottish Terrier", "Great Dane", "Portuguese Water Dog")
 
-  for (breed <- dogBreeds
-    if breed.contains("Terrier")
-    if !breed.startsWith("Yorkshire")
-    // if breed.contains("Terrier") && !breed.startsWith("Yorkshire")
-  )
+for (breed <- dogBreeds
+  if breed.contains("Terrier")
+  if !breed.startsWith("Yorkshire")
+  // if breed.contains("Terrier") && !breed.startsWith("Yorkshire")
+)
     println(breed)
 ```
 ~~~
@@ -130,12 +130,12 @@ Scottish Terrier
 ```scala
 val dogBreeds = List("Doberman", "Yorkshire Terrier", "Dachshund", "Scottish Terrier", "Great Dane", "Portuguese Water Dog")
 
-  val filteredBreeds = for {
-    breed <- dogBreeds
-    if breed.contains("Terrier") && !breed.startsWith("Yorkshire")
-  } yield breed
+val filteredBreeds = for {
+  breed <- dogBreeds
+  if breed.contains("Terrier") && !breed.startsWith("Yorkshire")
+} yield breed
 
-  println(filteredBreeds)
+println(filteredBreeds)
 ```
 ~~~
 List(Scottish Terrier)
