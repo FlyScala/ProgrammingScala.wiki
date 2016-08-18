@@ -31,6 +31,7 @@
 1. [조건연산자](https://github.com/FlyScala/ProgrammingScala/wiki/3-8) - 우명인
 1. [try, catch, finally 사용하기](https://github.com/FlyScala/ProgrammingScala/wiki/3-9) - 우명인
 1. [이름에 의한 호출과 값에 의한 호출](https://github.com/FlyScala/ProgrammingScala/wiki/3-10) - 우명인
+
 # Part 2 기본기 다지기
 ## [[CHAPTER 4 패턴 매칭]]
 ## [[CHAPTER 5 암시]]
