@@ -227,6 +227,27 @@ val result: String = try {
 * Scala에서는  열거값이 기본 구성 요소가 아님 
 * Enumeration 클래스를 확장한 객체를 사용 
 
+* 예제 
+```scala
+object Breed extends Enumeration {
+  type Breed = Value
+  val doberman = Value("Doberman Pinscher")
+  val yorkie = Value("Yorkshire Terrier")
+  val scottie = Value("Scottish Terrier")
+  val dane = Value("Great Dane")
+  val portie = Value("Protuguese Water Dog")
+}
+
+println("ID\tBreed")
+for (breed <- Breed.values)
+  println(s"${breed.id}\t$breed")
+
+println("\nJust Terrier:")
+Breed.values.
+  filter(_.toString.endsWith("Terrier")).
+  foreach(println)
+```
+
 ## 3.13 문자열 인터폴레이션 
 
 * 문자열 인터폴레이선(interpolation) - 스칼라 2.10 부터 도입된 특징으로 중간에 빠져 있는 있던 정보를 채워 넣음
