@@ -248,6 +248,14 @@ Breed.values.
   foreach(println)
 ```
 
+* 열거값에 굳이 이름을 붙일 필요가 없는 경우 
+```scala
+object WeekDay extends Enumeration {
+  type WeekDay = Value 
+  val Mon, Tue, Wed, Thu, Fri, Sat, Sun = Value 
+} 
+```
+
 ## 3.13 문자열 인터폴레이션 
 
 * 문자열 인터폴레이선(interpolation) - 스칼라 2.10 부터 도입된 특징으로 중간에 빠져 있는 있던 정보를 채워 넣음
