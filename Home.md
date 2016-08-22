@@ -28,6 +28,8 @@
 1. [마치며](https://github.com/FlyScala/ProgrammingScala/wiki/CHAPTER-2-%EC%9E%85%EB%A0%A5%EC%9D%80-%EC%A1%B0%EA%B8%88%EB%A7%8C,-%EC%9D%BC%EC%9D%80-%EB%8D%94-%EB%A7%8E%EC%9D%B4#214-%EB%A7%88%EC%B9%98%EB%A9%B0) - 조우진
 
 ## [[CHAPTER 3 기초를 튼튼히]]
+1. 영역특화언어
+1. 스칼라 if문
 1. [스칼라 for 내장](https://github.com/FlyScala/ProgrammingScala/wiki/3-6) - 서인혁
 1. [다른 루프 표현](https://github.com/FlyScala/ProgrammingScala/wiki/3-7) - 서인혁
 1. [조건연산자](https://github.com/FlyScala/ProgrammingScala/wiki/3-8) - 우명인
