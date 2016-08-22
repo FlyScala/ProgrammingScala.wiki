@@ -223,6 +223,16 @@ val result: String = try {
 * lazy 키워드 사용 
 * 지연값을 마구 사용하는 것은 비효율적, 꼭 필요한 부분에서만 사용 
 
+```scala 
+object ExpensiveResource {
+  lazy val resource: Int = init() 
+  def init(): Int = {
+      // 시간이 오래 걸리는 작업 수행  
+      0 
+  }
+}
+```
+
 ## 3.12 열거값 
 * Scala에서는  열거값이 기본 구성 요소가 아님 
 * Enumeration 클래스를 확장한 객체를 사용 
