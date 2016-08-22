@@ -246,7 +246,7 @@ println(f"$$${gross}%.2f vs. $$${net}%.2f or ${percent}%.1f%%")
 println(f"$$$gross%.2f vs. $$$net%.2f or $percent%.1f%%")
 ```
 
-* ___Raw문자열 인터폴레이션 - \n과 같은 이스케이프 문자를 변환하지 않는다.
+* ___Raw문자열 인터폴레이션 - \n과 같은 이스케이프 문자를 변환하지 않는다.___
 ```scala
 raw"123\n$name\n456"
 ```
