@@ -32,7 +32,7 @@
 1. [빈 인자 목록이 있는 메서드](https://github.com/FlyScala/ProgrammingScala/wiki/3-2) - 박새미
 1. [우선순위 규칙](https://github.com/FlyScala/ProgrammingScala/wiki/3-3) - 박새미
 1. [언어특화영역](https://github.com/FlyScala/ProgrammingScala/wiki/3-4) - 박창규
-1. 스칼라 if문
+1. [스칼라 if문](https://github.com/FlyScala/ProgrammingScala/wiki/3-5) - 박창규
 1. [스칼라 for 내장](https://github.com/FlyScala/ProgrammingScala/wiki/3-6) - 서인혁
 1. [다른 루프 표현](https://github.com/FlyScala/ProgrammingScala/wiki/3-7) - 서인혁
 1. [조건연산자](https://github.com/FlyScala/ProgrammingScala/wiki/3-8) - 우명인
