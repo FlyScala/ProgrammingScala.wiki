@@ -257,6 +257,18 @@ Breed.values.
   filter(_.toString.endsWith("Terrier")).
   foreach(println)
 ```
+~~~
+ID    Breed
+0     Doberman Pinscher
+1     Yorkshire Terrier
+2     Scottish Terrier 
+3     Grate Dane 
+4     Portuguese Water Dog 
+
+Just Terrier: 
+Yorkshire Terrier
+Scottish Terrier 
+~~~
 
 * 열거값에 굳이 이름을 붙일 필요가 없는 경우 
 ```scala
