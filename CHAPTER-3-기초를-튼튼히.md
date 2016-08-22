@@ -225,7 +225,8 @@ val result: String = try {
 * 문자열 인터폴레이선(interpolation) - 1.4 동시성 맞보기(스칼라 2.10)부터 도입된 특징으로 중간에 빠져 있는 있던 정보를 채워 넣음)
 
 * 단순한 변수참조 - 중괄호 생략
-```val name = "Buck Trends"
+```scala
+val name = "Buck Trends"
 println(s"Hello, $name")
 ```
 * 달러 기호 $자체를 표시하려면 $$
