@@ -222,7 +222,7 @@ val result: String = try {
 ## 3.12 열거값 
 ## 3.13 문자열 인터폴레이션 
 
-* 문자열 인터폴레이선(interpolation) - 1.4 동시성 맞보기(스칼라 2.10)부터 도입된 특징으로 중간에 빠져 있는 있던 정보를 채워 넣음)
+* 문자열 인터폴레이선(interpolation) - 스칼라 2.10 부터 도입된 특징으로 중간에 빠져 있는 있던 정보를 채워 넣음
 
 * 단순한 변수참조 - 중괄호 생략
 ```scala
@@ -236,41 +236,89 @@ println("$") // $출력
 println(s"$")  // s를 붙이면 $는 인터폴레이선 처리를 위해 에러가 발생
 println(s"$$")  // $를 사용하기 위해서는 $$를 사용해야한다.
 ```
+
 * 문자열 인터폴레이션의 두가지 유형
 * ___printf와 같은 형식화를 지원___
+- println 을 printf 형식화로 사용하기 위해 자바의 Formtter(http://bit.ly/1wl7yOL) 를 사용한다.
+- 문자열 앞에 f를 붙이고 printf 형식 문자열을 덧붙여야 한다.
 ```scala
-val gross = 100000F
-val net = 64000F
-val percent = (net / gross * 100)
-println(f"$$${gross}%.2f vs. $$${net}%.2f or ${percent}%.1f%%")
-println(f"$$$gross%.2f vs. $$$net%.2f or $percent%.1f%%")
+println(f"$number%.4f")
 ```
-
+- 사용한 변수의 타입과 형식 지정이 일치해야 한다. 
+```scala
+val d = 100.22
+f"${d}%2d"
+```
+- 하지만 일부는 암시적 변환이 적용되기도 한다.
+```scala
+val i = 200
+f"${i}%.2f"
+```
 * ___Raw문자열 인터폴레이션 - \n과 같은 이스케이프 문자를 변환하지 않는다.___
 ```scala
 raw"123\n$name\n456"
 ```
 
-* println 을 printf 형식화로 사용하기 위해 자바의 Formtter(http://bit.ly/1wl7yOL)를 사용한다.
-* 문자열 앞에 f를 붙이고 printf 형식 문자열을 덧붙여야 한다.
-* 사용한 변수의 타입과 형식 지정이 일치해야 한다. 
-
-
-
-* 하지만 일부는 암시적 변환이 적용되기도 한다.
-
-
 * 여전히 자바의 String.format(http://bit.ly/1wl7Bdg) 정적 메서드를 사용해서 printf와 비슷한 형식화를 수행할 수 있다.
-
-
-* 스칼라가 자바 문자열을 사용.
-* 하지만 때로는 스칼라 컴파일러가 자바 문자열을 scala.collection.immutable.StringLike(http://bit.ly/18bCByX)로 감싸서 새로운 메서드를 추가하는 경우도 있음. -> format (인스턴스 메서드)
-
-
-* 마지막 제어 문자를 확장하지 않는 '로우' 형식.
+* 스칼라가 자바 문자열을 사용, 하지만 때로는 스칼라 컴파일러가 자바 문자열을 scala.collection.immutable.StringLike(http://bit.ly/18bCByX)로 감싸서 새로운 메서드를 추가하는 경우도 있음. -> format (인스턴스 메서드)
+```scala
+val s = "%02d: name = %s".format(5, "Dean Wampler")
+```
 
 * 자신만의 인터폴레이션을 정의할 수도 있다. -> 차후 암시(implicits)를 배우고 난 다음
 
-
 ## 3.14 트레이트: 스칼라 인터페이스와 혼합
+
+JAVA - interface : 자바8을 사용하지 않는 한, 메서드를 선언(declare) 할 수 있지만 정의(define) 할 수 없다. 또한 static 변수나 내포된 타입을 정의 할 수 있다.
+
+Scala - trait : 메서드를 선언하면서 원하면 정의까지 할 수 있는 인터페이스. 또한 트레이트에 인스턴스 필드를 선언하고 원한다면 타입값을 정의 할 수도 있다.
+
+* trait 은 스칼라 언어에서 필수적인 요소 중에 하나인데, 이를 이용해서 코드의 재사용을 극대화 할 수 있다. 클래스의 상속 관계와는 다르게 여러개의 trait 을 섞어서 사용할 수 있다.
+
+서비스 정의
+```scala
+class ServiceImportante(name: String) {
+  def work(i: Int): Int = {
+    println(s"ServiceImportante: Doing important work! $i")
+    i+1
+  }
+}
+
+val service1 = new ServiceImportante("uno")
+(1 to 3) foreach (i => println(s"Result: ${service1.work(i)}"))
+```
+
+```scala
+trait Logging {
+  def info   (message:String): Unit
+  def warning(message:String): Unit
+  def error  (message:String): Unit
+}
+
+trait StdoutLogging extends Logging {
+  def info    (message:String) = println(s"INFO:    $message")
+  def warning (message:String) = println(s"WARNING: $message")
+  def error   (message:String) = println(s"ERROR    $message")
+}
+```
+Logging은 자바 인터페이스와 정확히 같다. JVM 바이트 코드에서는 구현까지도 인터페이스와 동일
+```scala
+val service2 = new ServiceImportante("dos") with StdoutLogging {
+  override def work(i: Int): Int = {
+    info(s"String work: i = $i")
+    val result = super.work(i)
+    info(s"Ending work: i = $i, result = $result")
+    result
+  }
+}
+(1 to 3) foreach (i => println(s"Result: ${service2.work(i)}"))
+```
+
+* 자바 Interface와의 차이 - Java언어의 interface 는 이 interface를 상속받는 클래스들의 뼈대를 제공해 주지만 정작 메소드 구현은 interface를 상속받는 클라이언트 클래스를 구현하는 개발자가 전부 구현해야 한다. 하지만 Scala언어에서의 trait은 이와 다르게 구체적인 함수가 구현되어 있어서 이를 사용하는 개발자는 특별히 mix(섞어서) 함수를 구현하지 않고 바로 사용할 수 있다는 장점이 있다.
+* Java언어에서는 implements이지만 Scala언어에서는 그냥 extends 이다.
+* 트레이트를 혼합하기 위해서 with라는 키워드를 사용한다.
+* 스칼라에서 부모 클래스에서 정의한 구체적 매서드를 오버라이드 할 때 override 키워드를 명시한다.
+* 자바나 다른 언어에서처럼 super.work를 사용해서 부모 클래스에 있는  work 메서드를 사용.
+* 트레이트와 객체 합성에 대해서는 논의할 내용이 훨씬 많음. 나중에~~
+
 ## 3.15 마치며 
