@@ -224,7 +224,10 @@ val result: String = try {
 
 * 문자열 인터폴레이선(interpolation) - 1.4 동시성 맞보기(스칼라 2.10)부터 도입된 특징으로 중간에 빠져 있는 있던 정보를 채워 넣음)
 
-** 단순한 변수참조 - 중괄호 생략
+* 단순한 변수참조 - 중괄호 생략
+```val name = "Buck Trends"
+println(s"Hello, $name")
+```
 * 달러 기호 $자체를 표시하려면 $$
 * println 을 printf 형식화로 사용하기 위해 자바의 Formtter(http://bit.ly/1wl7yOL)를 사용한다.
 * 문자열 앞에 f를 붙이고 printf 형식 문자열을 덧붙여야 한다.
