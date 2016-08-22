@@ -229,10 +229,30 @@ val result: String = try {
 val name = "Buck Trends"
 println(s"Hello, $name")
 ```
+
 * 달러 기호 $자체를 표시하려면 $$
+```scala
+println("$") // $출력
+println(s"$")  // s를 붙이면 $는 인터폴레이선 처리를 위해 에러가 발생
+println(s"$$")  // $를 사용하기 위해서는 $$를 사용해야한다.
+```
+* 문자열 인터폴레이션의 두가지 유형
+* ___printf와 같은 형식화를 지원___
+```scala
+val gross = 100000F
+val net = 64000F
+val percent = (net / gross * 100)
+println(f"$$${gross}%.2f vs. $$${net}%.2f or ${percent}%.1f%%")
+println(f"$$$gross%.2f vs. $$$net%.2f or $percent%.1f%%")
+```
+
+* ___Raw문자열 인터폴레이션 - \n과 같은 이스케이프 문자를 변환하지 않는다.
+```scala
+raw"123\n$name\n456"
+```
+
 * println 을 printf 형식화로 사용하기 위해 자바의 Formtter(http://bit.ly/1wl7yOL)를 사용한다.
 * 문자열 앞에 f를 붙이고 printf 형식 문자열을 덧붙여야 한다.
-
 * 사용한 변수의 타입과 형식 지정이 일치해야 한다. 
 
 
