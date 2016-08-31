@@ -60,8 +60,8 @@ LIM: 6
 
 ## [[CHAPTER 5 암시]]
 ```
-1: 우명인
-5.2.1~5.2.4: 우명인, 
+1. [5.1 암시적 인자](https://github.com/FlyScala/ProgrammingScala/wiki/5.1 암시적인자) - 우명인
+1. [5.2 암시적 인자를 사용하는 시나리오 1~4](https://github.com/FlyScala/ProgrammingScala/wiki/5.2 암시적 인자를 사용하는 시나리오 1~4) - 우명인
 5.2.5~5.2.8: 서인혁, 
 3: 박창규,
 4, 5: 이정훈,
