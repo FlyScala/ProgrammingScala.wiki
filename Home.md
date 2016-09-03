@@ -61,7 +61,7 @@ LIM: 6
 ## [[CHAPTER 5 암시]]
 1. [5.1 암시적 인자](https://github.com/FlyScala/ProgrammingScala/wiki/5.1 암시적인자) - 우명인
 1. [5.2 암시적 인자를 사용하는 시나리오 1~4](https://github.com/FlyScala/ProgrammingScala/wiki/5.2 암시적 인자를 사용하는 시나리오 1~4) - 우명인
-1. [5.2.5 ~ 5.2.8 타입 소거 우회하기 ~ 암시적 인자를 처리하기 위한 규칙](https://github.com/FlyScala/ProgrammingScala/wiki/5.2.5_8)
+1. [5.2.5 ~ 5.2.8 타입 소거 우회하기 ~ 암시적 인자를 처리하기 위한 규칙](https://github.com/FlyScala/ProgrammingScala/wiki/5.2.5_8) - 서인혁
 ```
 5.2.5~5.2.8: 서인혁, 
 3: 박창규,
