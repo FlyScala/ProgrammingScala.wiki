@@ -63,6 +63,8 @@ LIM: 6
 1. [5.2 암시적 인자를 사용하는 시나리오 1~4](https://github.com/FlyScala/ProgrammingScala/wiki/5.2 암시적 인자를 사용하는 시나리오 1~4) - 우명인
 1. [5.2.5 ~ 5.2.8 타입 소거 우회하기 ~ 암시적 인자를 처리하기 위한 규칙](https://github.com/FlyScala/ProgrammingScala/wiki/5.2.5_8) - 서인혁
 1. [5.3 암시적 변환](https://github.com/FlyScala/ProgrammingScala/wiki/5.3-암시적-변환) - 박창규
+1. [5.7 암시 해결 규칙] (https://github.com/FlyScala/ProgrammingScala/wiki/5.6-%EC%95%94%EC%8B%9C-%ED%95%B4%EA%B2%B0-%EA%B7%9C%EC%B9%99) - 이현희
+1. [5.8 암시를 현명하게 활용하기 / 5.9 마치며] (https://github.com/FlyScala/ProgrammingScala/wiki/5.8-%EC%95%94%EC%8B%9C%EB%A5%BC-%ED%98%84%EB%AA%85%ED%95%98%EA%B2%8C-%ED%99%9C%EC%9A%A9---5.9-%EB%A7%88%EC%B9%98%EB%A9%B0) - 이현희
 ```
 5.2.5~5.2.8: 서인혁, 
 3: 박창규,
