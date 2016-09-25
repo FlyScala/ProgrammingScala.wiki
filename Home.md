@@ -108,6 +108,8 @@ LIM: 6
 1. [7.3 for 내장의 변환 규칙] (https://github.com/FlyScala/ProgrammingScala/wiki/7.3) - 서인혁
 1. [7.4.1 컨테이너로서의 Option](https://github.com/FlyScala/ProgrammingScala/wiki/7.4.1) - 우명인
 1. [7.4.2 Either: Option의 논리적 확장](https://github.com/FlyScala/ProgrammingScala/wiki/7.4.2) - 우명인
+1. [7.4.3 Try: 할 수 있는 일이 없을 때](https://github.com/FlyScala/ProgrammingScala/wiki/7.4.3) - 이정훈
+1. [7.4.4 스칼라제드의 Validation](https://github.com/FlyScala/ProgrammingScala/wiki/7.4.4) - 이정훈
 
 ## [[CHAPTER 8 스칼라 객체지향 프로그래밍]]
 ## [[CHAPTER 9 트레이트]]
