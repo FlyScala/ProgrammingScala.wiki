@@ -104,7 +104,7 @@ LIM: 6
 4.5 이현희
 ```
 1. [7.1 돌아보기: for 내장의 기본요소] (https://github.com/FlyScala/ProgrammingScala/wiki/7.1) - 박새미
-1. [7.3 for 내장의 변환 규칙] (https://github.com/FlyScala/ProgrammingScala/wiki/7.3) - 박새미
+1. [7.3 for 내장의 변환 규칙] (https://github.com/FlyScala/ProgrammingScala/wiki/7.3) - 박창규
 1. [7.4.1 컨테이너로서의 Option](https://github.com/FlyScala/ProgrammingScala/wiki/7.4.1) - 우명인
 1. [7.4.2 Either: Option의 논리적 확장](https://github.com/FlyScala/ProgrammingScala/wiki/7.4.2) - 우명인
 
