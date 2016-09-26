@@ -110,6 +110,7 @@ LIM: 6
 1. [7.4.2 Either: Option의 논리적 확장](https://github.com/FlyScala/ProgrammingScala/wiki/7.4.2) - 우명인
 1. [7.4.3 Try: 할 수 있는 일이 없을 때](https://github.com/FlyScala/ProgrammingScala/wiki/7.4.3) - 이정훈
 1. [7.4.4 스칼라제드의 Validation](https://github.com/FlyScala/ProgrammingScala/wiki/7.4.4) - 이정훈
+1. [7.5 마치며] - 이현희
 
 ## [[CHAPTER 8 스칼라 객체지향 프로그래밍]]
 ## [[CHAPTER 9 트레이트]]
