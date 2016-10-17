@@ -57,6 +57,9 @@ LIM: 6
 1. [[케이스 절의 변수 바인딩에 대해 더 살펴보기]]
 1. [[타입 일치에 대해 더 살펴보기]]
 1. [[봉인된 클래스 계층과 매치의 완전성]]
+1. [[5.12 패턴 매칭의 다른 사용법]](https://github.com/FlyScala/ProgrammingScala/wiki/CHAPTER-4-%ED%8C%A8%ED%84%B4-%EB%A7%A4%EC%B9%AD#412-%ED%8C%A8%ED%84%B4-%EB%A7%A4%EC%B9%AD%EC%9D%98-%EB%8B%A4%EB%A5%B8-%EC%82%AC%EC%9A%A9%EB%B2%95)
+1. [[5.13 패턴 매칭에 대한 설명을 마치며]](https://github.com/FlyScala/ProgrammingScala/wiki/CHAPTER-4-%ED%8C%A8%ED%84%B4-%EB%A7%A4%EC%B9%AD#413-%ED%8C%A8%ED%84%B4-%EB%A7%A4%EC%B9%AD%EC%97%90-%EB%8C%80%ED%95%9C-%EC%84%A4%EB%AA%85%EC%9D%84-%EB%A7%88%EC%B9%98%EB%A9%B0)
+1. [[5.14 마치며]](https://github.com/FlyScala/ProgrammingScala/wiki/CHAPTER-4-%ED%8C%A8%ED%84%B4-%EB%A7%A4%EC%B9%AD#414-%EB%A7%88%EC%B9%98%EB%A9%B0)
 
 ## [[CHAPTER 5 암시]]
 1. [5.1 암시적 인자](https://github.com/FlyScala/ProgrammingScala/wiki/5.1 암시적인자) - 우명인
