@@ -141,6 +141,7 @@ LIM: 6
 우명인 9.4
 박새미 9.4
 ```
+1. [트레이트 쌓기](https://github.com/FlyScala/ProgrammingScala/wiki/9.3-Stackable-Traits) - 박창규
 1. [트레이트 만들기](https://github.com/FlyScala/ProgrammingScala/wiki/9.4-트레이트 만들기) - 우명인
 
 ## [[CHAPTER 10 스칼라 객체 시스템 I]]
