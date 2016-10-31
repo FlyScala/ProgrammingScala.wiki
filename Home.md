@@ -142,6 +142,7 @@ LIM: 6
 박새미 9.4
 ```
 1. [믹스인으로서의 트레이트](https://github.com/FlyScala/ProgrammingScala/wiki/9.2-믹스인으로서의 트레이트) - 이현희
+1. [믹스인으로서의 트레이트2](https://github.com/FlyScala/ProgrammingScala/wiki/9.2-믹스인으로서의 트레이트2) - 이정훈
 1. [트레이트 쌓기](https://github.com/FlyScala/ProgrammingScala/wiki/9.3-Stackable-Traits) - 박창규
 1. [트레이트 만들기](https://github.com/FlyScala/ProgrammingScala/wiki/9.4-트레이트 만들기) - 우명인
 
